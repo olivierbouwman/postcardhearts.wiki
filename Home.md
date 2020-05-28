@@ -1,10 +1,14 @@
-Requirements
+## Instructions
+
+### You should have
 * A postcard with 2 hearts.
-* Lights, I used USB powered, full color LED string lights ([Amazon link](https://www.amazon.com/gp/product/B07QNVSR6L))
+* Lights, I used USB powered, full color LED string lights. They should cost around $10 to $15 and comes with a remote ([Amazon link 1](https://www.amazon.com/gp/product/B07QNVSR6L) [Amazon link 2](https://www.amazon.com/TaoTronics-TT-SL213-Christmas-Decorations-Waterproof/dp/B081SJBVSQ))
 * Scissors
 * Scotch tape
 
 [[images/2.jpg]]
+
+## Steps
 
 1. Cut out the two hearts using scissors along the thick black line.
 
