@@ -18,7 +18,7 @@
 
 [[images/4.jpg]]
 
-3. Tape each heart half together on the inside (without printed lines). Each heart has 7 connections that need to be taped. Try to tape the pieces so they're touching.
+3. Tape each heart half together on the inside (without printed lines). Each heart has 7 connections that need to be taped. Try to tape the pieces so they're touching. Any space between taped pieces will show as a bright line when the light is on, it'll look better when this is minimized.
 
 [[images/5.jpg]]
 [[images/6.jpg]]
