@@ -27,6 +27,6 @@ You should have
 6. Put the wound up lights inside the heart and tape up the last 4 lines of the heart on the outside (it's too hard to tape these lines on the inside).
 [[images/10.jpg]]
 
-6. Done!
+6. Done! I like to plug the heart into a usb port on my monitor so it turns on and off with my monitor but they should work in any usb port or power plug. I like the fade or smooth mode.
 [[images/11.jpg]]
 [[images/12.jpg]]
