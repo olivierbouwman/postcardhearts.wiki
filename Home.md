@@ -1,12 +1,11 @@
 ## Instructions
 
-### You should have
+You should have
 * 2 heart halves that are pre-cut and scored.
 * USB Lights
 * Scotch tape
 [[images/1.jpg]]
 
-## Steps
 1. Carefully push the pre-cut hearts out of the surrounding card.
 [[images/2.jpg]]
 
