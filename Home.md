@@ -9,7 +9,7 @@ You should have
 1. Carefully push the pre-cut hearts out of the surrounding card.
 [[images/2.jpg]]
 
-2. Make the folds along the score lines. You'll get the best results if you have the score lines pointing upwards and you begin by making all folds into valley folds (crease at the bottom). You can use your nail to glide over the fold to make the folds nice and tight. After that, change all folds except 4 marked with the black dotted lines into mountain folds (crease at the top). If you start by making the folds into mountain folds right away, the fold lines won't look as good and it'll be harder to make the first fold as well.
+2. Make the folds along the score lines. You'll get the best results if you have the score lines pointing upwards and you begin by making all folds into valley folds (crease at the bottom). You can use your nail to glide over the fold to make the folds nice and tight. After that, change all folds except the 4 marked here with the black dotted lines into mountain folds (crease at the top). If you start by making the folds into mountain folds right away, the fold lines won't look as good and it'll be harder to make the first fold as well.
 [[images/3.jpg]]
 
 3. Tape each heart half together on the inside (underneath all the mountain folds). Each heart has 7 connections that need to be taped. Try to tape the connecting pieces so they're touching. Any space between taped pieces will show as a bright line when the light is on, it'll look better when this space is minimized.
