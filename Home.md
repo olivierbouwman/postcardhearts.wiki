@@ -1,36 +1,33 @@
 ## Instructions
 
 ### You should have
-* A postcard with 2 heart halves printed on it.
-* Lights, I used USB powered, full color, LED fairy lights. They should cost around $10 to $15 and comes with a remote ([Amazon link 1](https://www.amazon.com/TaoTronics-TT-SL213-Christmas-Decorations-Waterproof/dp/B081SJBVSQ), [Amazon link 2](https://www.amazon.com/gp/product/B07QNVSR6L))
-* Scissors
+* 2 heart halves that are pre-cut and scored.
+* USB Lights
 * Scotch tape
-
-[[images/2.jpg]]
+[[images/1.jpg]]
 
 ## Steps
+1. Carefully push the pre-cut hearts out of the surrounding card.
+[[images/2.jpg]]
 
-1. Cut out the two hearts using scissors along the thick black line.
-
+2. Make the folds along the score lines. You'll get the best results if you have the score lines pointing upwards and you begin by making all folds into valley folds (crease at the bottom). You can use your nail to glide over the fold to make the folds nice and tight. After that, change all folds except 4 marked with the black dotted lines into mountain folds (crease at the top). If you start by making the folds into mountain folds right away, the fold lines won't look as good and it'll be harder to make the first fold as well.
 [[images/3.jpg]]
 
-2. Make the folds. Mountain folds (21 folds) are thin solid lines, valley folds (4 folds) are dotted lines. Fold the paper all the way and glide your nail over the paper to make nice sharp folds.
-
+3. Tape each heart half together on the inside (underneath all the mountain folds). Each heart has 7 connections that need to be taped. Try to tape the connecting pieces so they're touching. Any space between taped pieces will show as a bright line when the light is on, it'll look better when this space is minimized.
 [[images/4.jpg]]
-
-3. Tape each heart half together on the inside (without printed lines). Each heart has 7 connections that need to be taped. Try to tape the pieces so they're touching. Any space between taped pieces will show as a bright line when the light is on, it'll look better when this is minimized.
-
 [[images/5.jpg]]
+
+4. Wind up the lights so they'll fit nicely into the heart. You have to try and make it pretty tight so the lights don't touch the sides of the heart when they're inside. Any light that touches the side will show up as a bright dot. If no lights touch the paper you'll get nice uniform lighting.
 [[images/6.jpg]]
 
-4. Tape the two heart halves together on the inside, starting at the bottom. Things will get tight as you make your way to the top of the heart, leave the top 4 lines open.
-
+5. Tape the two heart halves together on the inside, starting at the bottom. Things will get tight as you make your way to the top of the heart. You can always tape on the outside but it'll look better if you tape as much as you can on the inside. leave the top 4 lines open.
 [[images/7.jpg]]
 
-5. Wind up your LED lights so they're in a small circle that will fit nicely into your heart. Put them inside and tape up the last 4 lines of the heart.
-
+6. Put the wound up lights inside the heart and tape up the last 4 lines of the heart on the outside (it's too hard to tape these lines on the inside).
 [[images/8.jpg]]
 
 6. Done!
-
 [[images/9.jpg]]
+[[images/10.jpg]]
+[[images/11.jpg]]
+[[images/12.jpg]]
