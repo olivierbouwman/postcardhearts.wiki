@@ -22,11 +22,11 @@ You should have
 
 5. Tape the two heart halves together on the inside, starting at the bottom. Things will get tight as you make your way to the top of the heart. You can always tape on the outside but it'll look better if you tape as much as you can on the inside. leave the top 4 lines open.
 [[images/8.jpg]]
-
-6. Put the wound up lights inside the heart and tape up the last 4 lines of the heart on the outside (it's too hard to tape these lines on the inside).
 [[images/9.jpg]]
 
-6. Done!
+6. Put the wound up lights inside the heart and tape up the last 4 lines of the heart on the outside (it's too hard to tape these lines on the inside).
 [[images/10.jpg]]
+
+6. Done!
 [[images/11.jpg]]
 [[images/12.jpg]]
